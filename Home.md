@@ -1,6 +1,6 @@
 # Table of Contents
-1. [First Content](First-content)
-2. [Second Content](Second-content)
+1. [First Content](First-Content)
+2. [Second Content](Second-Content)
 
 # First Content
 Some content here.
