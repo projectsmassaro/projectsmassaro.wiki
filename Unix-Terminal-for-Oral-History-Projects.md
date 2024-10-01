@@ -10,6 +10,9 @@ Definition of the project
 * Ensure you have a machine with a Unix-based operating system installed (e.g., Linux distributions or macOS).
 * Make sure your dataset of interviews is converted to .txt format.
 # Create the Project Folder
+## Using the Command Line Interface (CLI)
+
+## Using the Graphical User Interface (GUI)
 Some additional content here.
 # Third Content
 Some other.
