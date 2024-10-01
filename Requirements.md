@@ -1,1 +1,0 @@
-The main prerequisite to ensure the correct working of the project is to have available a terminal 
