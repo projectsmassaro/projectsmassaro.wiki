@@ -4,7 +4,7 @@
 3. [Third Content](Third-Content)
 
 # Requirements
-Some content here.
+Ensure you have a machine with a Unix-based operating system installed (e.g., Linux distributions or macOS).
 # Second Content
 Some additional content here.
 # Third Content
