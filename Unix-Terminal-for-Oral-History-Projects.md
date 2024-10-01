@@ -5,7 +5,7 @@
 4. [Third Content](#Third-Content)
 
 # Overview
-Definition of the project
+This project provides a step-by-step guide for oral historians, particularly those using the life story approach, on how to efficiently search through large digital corpora of transcribed interviews using the UNIX "grep" command. The guide covers organizing the corpus, executing grep for targeted term searches, and managing output results.
 # Requirements
 * Ensure you have a machine with a Unix-based operating system installed (e.g., Linux distributions or macOS).
 * Make sure your dataset of interviews is converted to .txt format.
