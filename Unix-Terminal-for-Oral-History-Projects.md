@@ -11,6 +11,9 @@ This project provides a step-by-step guide for oral historians, particularly tho
 * Make sure your dataset of interviews is converted to .txt format.
 # Create the Project Folder
 ## Using the Command Line Interface (CLI)
+Open the Unix terminal and create a new folder in your home directory by running the following command:
+``mkdir SearchTerm``
+
 
 ## Using the Graphical User Interface (GUI)
 Some additional content here.
