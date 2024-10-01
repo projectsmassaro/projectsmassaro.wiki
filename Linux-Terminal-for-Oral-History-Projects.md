@@ -1,13 +1,13 @@
 # Table of Contents
-1. [First Content](First-Content)
+1. [Requirements](Requirements)
 2. [Second Content](Second-Content)
 3. [Third Content](Third-Content)
 
-# First Content
+# Requirements
 Some content here.
-## Second Content
+# Second Content
 Some additional content here.
-## Third Content
+# Third Content
 Some other.
 
 Welcome to the projectsmassaro wiki!
